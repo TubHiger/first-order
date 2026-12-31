@@ -1,0 +1,7 @@
+command: ["python", "app.py"]
+env:
+  - name: WAREHOUSE_ID
+    valueFrom: sql-warehouse
+  # Optional: the name of a chat model on your Serving page. Empty means the template pitch is used.
+  - name: PITCH_MODEL
+    value: ""
